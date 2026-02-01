@@ -1,0 +1,6 @@
+a=("bmw","benz","audi","ferrari","lamborghini")
+print(a[::-1])  
+print(len(a))
+print(len(a[3]))
+print(a[3])
+a.remove("bmw")

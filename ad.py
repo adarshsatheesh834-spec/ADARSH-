@@ -1,0 +1,16 @@
+a=["bmw","benz","audi","ferrari","lamborghini"]
+print(len(a))
+s="polo"
+print(len(s))
+print(len(a[3]))
+a[3]="porsche"
+print(a)
+a.remove("benz")
+print(a)
+a[2]=a.append("benz")
+a[2]="porsche"
+print(a)
+a.insert(2,"polo")
+print(a)
+a.pop()
+print(a)
